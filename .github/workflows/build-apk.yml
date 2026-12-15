@@ -39,7 +39,10 @@ jobs:
 
       - name: Create the Android project
         run: npx cap add android
-
+        
+      - name: Generate app icons
+        run: npx capacitor-assets generate --android
+      
       - name: Copy the web build into the Android project
         run: npx cap sync android
 
